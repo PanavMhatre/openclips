@@ -1,6 +1,6 @@
 # OpenClips Strategy Brief
 
-Generated: 2026-12-15T04:05:05Z
+Generated: 2026-12-16T03:13:59Z
 
 ## Methodology Diagnostics
 
@@ -59,8 +59,8 @@ NVIDIA/Compute content launched in the final week of this analysis window and is
 | Topic | Posts | AvgViews | VpD | AvgER% | Flags |
 |---|---|---|---|---|---|
 | Personal Finance | 1 | 1007 | 5.3 | 0.00% | FM7:underpub |
-| Business/Contrarian | 7 | 561 | 3.1 | 0.00% | — |
-| Startup Finance | 5 | 318 | 1.8 | 0.00% | — |
+| Business/Contrarian | 7 | 561 | 3.0 | 0.00% | — |
+| Startup Finance | 5 | 318 | 1.7 | 0.00% | — |
 | AI Memory | 2 | 254 | 1.5 | 0.00% | FM7:underpub |
 | Tesla/Elon | 6 | 196 | 1.0 | 0.00% | FM6:spike |
 | Sports Finance | 6 | 175 | 1.0 | 0.00% | FM6:spike |
@@ -71,7 +71,7 @@ NVIDIA/Compute content launched in the final week of this analysis window and is
 | NVIDIA/Compute | 83 | 36 | 0.2 | 0.00% | FM6:spike |
 | Scaling Laws | 10 | 20 | 0.1 | 0.00% | FM6:spike |
 | AI Hardware | 1 | 10 | 0.1 | 0.00% | FM7:underpub |
-| DeepSeek/China | 17 | 8 | 0.1 | 0.00% | FM6:spike |
+| DeepSeek/China | 17 | 8 | 0.0 | 0.00% | FM6:spike |
 | DeepMind | 2 | 4 | 0.0 | 0.00% | FM7:underpub |
 | Health/Diet | 3 | 2 | 0.0 | 0.00% | FM7:underpub |
 
