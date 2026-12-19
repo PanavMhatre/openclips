@@ -1,6 +1,6 @@
 # OpenClips Strategy Brief
 
-Generated: 2026-12-18T14:26:38Z
+Generated: 2026-12-19T13:37:42Z
 
 ## Methodology Diagnostics
 
@@ -63,7 +63,7 @@ NVIDIA/Compute content launched in the final week of this analysis window and is
 | Startup Finance | 5 | 318 | 1.7 | 0.00% | — |
 | AI Memory | 2 | 254 | 1.4 | 0.00% | FM7:underpub |
 | Tesla/Elon | 6 | 196 | 1.0 | 0.00% | FM6:spike |
-| Sports Finance | 6 | 175 | 1.0 | 0.00% | FM6:spike |
+| Sports Finance | 6 | 175 | 0.9 | 0.00% | FM6:spike |
 | Tax/Policy | 5 | 174 | 0.9 | 0.00% | FM6:spike |
 | Fed/Economy | 2 | 173 | 1.0 | 0.00% | FM7:underpub |
 | General AI | 242 | 118 | 0.6 | 0.00% | FM6:spike |
