@@ -1,6 +1,6 @@
 # OpenClips Strategy Brief
 
-Generated: 2026-12-19T13:37:42Z
+Generated: 2026-12-20T13:49:24Z
 
 ## Methodology Diagnostics
 
