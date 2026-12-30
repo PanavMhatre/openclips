@@ -1,6 +1,6 @@
 # OpenClips Strategy Brief
 
-Generated: 2026-12-29T15:58:39Z
+Generated: 2026-12-30T15:35:11Z
 
 ## Methodology Diagnostics
 
@@ -69,7 +69,7 @@ NVIDIA/Compute content launched in the final week of this analysis window and is
 | General AI | 242 | 119 | 0.6 | 0.00% | FM6:spike |
 | OpenAI/Pricing | 18 | 42 | 0.2 | 0.00% | FM6:spike |
 | NVIDIA/Compute | 83 | 37 | 0.2 | 0.00% | FM6:spike |
-| Scaling Laws | 10 | 20 | 0.1 | 0.00% | FM6:spike |
+| Scaling Laws | 10 | 21 | 0.1 | 0.00% | FM6:spike |
 | AI Hardware | 1 | 10 | 0.1 | 0.00% | FM7:underpub |
 | DeepSeek/China | 17 | 8 | 0.0 | 0.00% | FM6:spike |
 | DeepMind | 2 | 4 | 0.0 | 0.00% | FM7:underpub |
